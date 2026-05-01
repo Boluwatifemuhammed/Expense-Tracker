@@ -1,0 +1,155 @@
+/* *{
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'poppins';
+    
+}
+.container{
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+    width: 90%;
+
+}
+form{
+    margin: 1em 0;
+    gap: 15px;
+    display: flex;
+    width: 90%;
+}
+
+form input, select, button{
+    padding: 0.5rem 0.5rem;
+    border-radius: 0.5em;
+    font-family: 'poppins';
+    font-size: 70%;
+    border: 1px solid #ccc;
+
+    
+}
+button{
+    background-color: rgb(40, 40, 219);
+    border: none;
+    cursor: pointer;
+    color: white;
+}
+button:hover{
+    background-color: rgb(29, 29, 155);
+}
+.expense-table table{
+    width: 90%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-size: 80%;
+    margin-left: 0;
+}
+.expense-table td, th{
+    border: 1px solid #ddd;
+}
+.total-amount{
+    text-align: right;
+    font-size: 80%;
+
+}
+.filter{
+    text-align: right;
+    margin-bottom: 20px;
+    font-size: 80%;
+
+
+}
+.filter label{
+    margin-right: 10px;
+} */
+
+
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;   
+ }
+ html, body {
+    height: 100%;
+    overflow: hidden;         
+    font-family: 'poppins';
+ }
+ 
+ body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f5f5;
+ }
+ 
+ .container {
+    max-width: 600px;
+    width: 90%;
+    height: 90vh;              
+    padding: 20px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;    
+    justify-content: start;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+ }
+ /* Form styling */
+ form {
+    margin: 1em 0;
+    gap: 15px;
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;   
+}
+           
+ form input, select, button {
+    padding: 0.5rem;
+    border-radius: 0.5em;
+    font-family: 'poppins';
+    font-size: 70%;
+    border: 1px solid #ccc;
+    flex: 1;
+    min-width: 100px;
+ }
+
+ button {
+    background-color: rgb(40, 40, 219);
+    border: none;
+    cursor: pointer;
+    color: white;
+ }
+ button:hover {
+    background-color: rgb(29, 29, 155);
+ }
+
+
+ .expense-table {
+    flex: 1;                  
+    overflow-y: auto;         
+    margin-top: 10px;
+ }
+ .expense-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 80%;
+ }
+ .expense-table td, th {
+    border: 1px solid #ddd;
+    padding: 5px;
+ }
+
+ .total-amount,
+ .filter {
+    text-align: right;
+    font-size: 80%;
+    margin-top: 10px;
+ }
+ .filter label {
+    margin-right: 10px;
+ }
